@@ -2,4 +2,4 @@
 This is my first Git Repository.
 
 <br>
-Authur-Surendra bhatta
+Authur-Surendra (bhatta)
